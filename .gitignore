@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 测试/调试
+*.bak
+*.tmp
+*.log
+*.bak*.xlsx
+.geo-progress.json
+.geo-discover.json
+
+# 用户输入数据 (按使用场景通常是外部目录, 不应提交)
+# 若要打包示例, 取消下面注释
+# sample_data/
